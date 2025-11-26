@@ -1,0 +1,63 @@
+
+/* resetear la configuración que aplica cada navegador */
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+
+:root {
+	/* Paleta de colores obtenida en Coolors: https://coolors.co/palette/0d1b2a-1b263b-415a77-778da9-e0e1dd */	
+	--ink-black: #0d1b2aff;
+	--prussian-blue: #1b263bff;
+	--dusk-blue: #415a77ff;
+	--dusty-denim: #778da9ff;
+	--alabaster-grey: #e0e1ddff;			
+}
+
+body {	
+	background-color: var(--ink-black);	
+	color: var(--alabaster-grey);
+}
+
+h1 {
+	color: var(--alabaster-grey);
+}
+
+h2, h3 {
+	color: var(--dusk-blue);
+}
+
+
+/* efecto de deslizamiento con hover para el link de cada pestañas*/
+a {		
+	transform: translateX(0);
+	will-change: transform;
+	transition: transform 0.2s ease-in-out;
+}
+.
+a:hover {
+	transform: translateX(10px);
+}
+
+/* animación de entrada para el texto del acordeon y de las pestañas. */
+@keyframes fadeIn {
+	0% {
+		opacity: 0;
+	}	
+	
+	100% {
+		opacity: 1;		
+	}
+}
+
+.accordion-content {	
+	overflow: hidden;	
+	will-change: opacity;
+}
+
+.accordion-item.is-active .accordion-content {	
+	animation: fadeIn 0.8s ease-in-out forwards;
+}
+
