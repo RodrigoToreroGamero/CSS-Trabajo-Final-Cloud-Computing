@@ -36,7 +36,7 @@ a {
 	will-change: transform;
 	transition: transform 0.2s ease-in-out;
 }
-.
+
 a:hover {
 	transform: translateX(10px);
 }
@@ -60,4 +60,5 @@ a:hover {
 .accordion-item.is-active .accordion-content {	
 	animation: fadeIn 0.8s ease-in-out forwards;
 }
+
 
